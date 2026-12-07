@@ -2,7 +2,7 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Hariom%20Kumar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Software%20Engineer%20%C2%B7%20AI%20Engineer&descAlignY=56&descSize=17)
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=660&lines=Currently+at+Synaptyx+AI;Building+AI+products+for+education;RAG%2C+fine-tuning+and+LLM+evaluation;Full-stack+with+Next.js%2C+FastAPI+%26+PostgreSQL;Data+Science+%40+IIT+Madras" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=660&lines=AI+Apprentice+%40+Synaptyx+AI;Building+AI+products+for+education;RAG%2C+fine-tuning+and+LLM+evaluation;Full-stack+with+Next.js%2C+FastAPI+%26+PostgreSQL;Data+Science+%40+IIT+Madras" alt="Typing SVG" /></a>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-hariom.dpdns.org-A78BFA?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hariom.dpdns.org)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-hariomiitm-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hariomiitm/)
@@ -18,7 +18,7 @@
 
 ## 👋 About Me
 
-I'm a full-stack and AI engineer, currently at **Synaptyx AI**, and a BS Data Science & Applications student at **IIT Madras**. Before this I spent three months as an **AI Engineer at Adhyay AI**, shipping AI software for schools on Google Cloud GPUs.
+I'm a full-stack and AI engineer, currently an **AI Apprentice at Synaptyx AI**, and a BS Data Science & Applications student at **IIT Madras**. Before this I spent three months as an **AI Engineer at Adhyay AI**, shipping AI software for schools on Google Cloud GPUs.
 
 - 🤖 **AI** — RAG with hybrid retrieval, QLoRA fine-tuning, LLM evaluation and A/B testing, structured outputs, multi-provider fallback
 - 🧩 **Full stack** — Next.js, React, Vue.js, FastAPI, Flask, PostgreSQL, Prisma, Celery and Redis
@@ -31,7 +31,7 @@ I'm a full-stack and AI engineer, currently at **Synaptyx AI**, and a BS Data Sc
 
 ## 💼 Experience
 
-### 🟣 Synaptyx AI &nbsp;·&nbsp; *Current*
+### 🟣 AI Apprentice — Synaptyx AI &nbsp;·&nbsp; *Dec 2026 – Present*
 
 ### 🟣 AI Engineer — Adhyay AI Pvt. Ltd. &nbsp;·&nbsp; *Sep 2026 – Dec 2026* &nbsp;·&nbsp; Remote
 Personalized learning platform for schools (EdTech).
@@ -103,6 +103,7 @@ Gamified civic grievance platform built by a five-person Scrum team. **Won Best 
 
 | Project | What it is | Stack |
 |---|---|---|
+| Plate Pulse ![In progress](https://img.shields.io/badge/in%20progress-A78BFA?style=flat-square) | College mess app connecting students and mess staff, for web and mobile | Lovable |
 | [DocMentor](https://github.com/Hariomkr147/DocMentor) | RAG chatbot over your PDFs with page-level citations | FastAPI · Next.js · Gemini · FAISS · Docker |
 | [Placement Portal](https://github.com/Hariomkr147/placement-portal) | Recruitment workflows for admins, companies and students, with reminders, monthly reports and CSV exports | Flask · Vue.js · Celery · Redis |
 | [Vehicle Parking App](https://github.com/Hariomkr147/vehicle-parking-app) | Multi-user parking lot booking and management with admin analytics | Flask · SQLite |
